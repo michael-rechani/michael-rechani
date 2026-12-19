@@ -8,12 +8,12 @@
   <br>
   <a href="https://www.linkedin.com/in/michaelrechani/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge"></a>
   &nbsp;
-  <img alt="16+ years in tech" src="https://img.shields.io/badge/16%2B_years_in_tech-8661C5?style=for-the-badge">
+  <img alt="15+ years of experience" src="https://img.shields.io/badge/15%2B_years_of_experience-8661C5?style=for-the-badge">
 </p>
 
 ## 👋 Hi, I'm Michael
 
-I help teams design secure cloud platforms, modernize applications, and build grounded AI solutions. My background spans **16+ years** across financial services, healthcare, energy, media, and the public sector.
+I help teams design secure cloud platforms, modernize applications, and build grounded AI solutions. My background spans **15+ years** across financial services, healthcare, energy, media, and the public sector.
 
 ## 🔭 What I'm Building Now
 
@@ -57,6 +57,9 @@ I help teams design secure cloud platforms, modernize applications, and build gr
     <td align="center" width="200">
       <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/"><img src="https://images.credly.com/size/340x340/images/4136ced8-75d5-4afb-8677-40b6236e2672/azure-ai-fundamentals-600x600.png" alt="Azure AI Fundamentals" width="120"></a><br>
       <sub><b>Azure AI Fundamentals</b></sub>
+    </td>
+    <td align="center" width="200">
+      <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/"><sub><b>Azure Administrator Associate</b></sub></a>
     </td>
   </tr>
 </table>
