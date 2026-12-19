@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Michael Rechani — Senior Cloud Solution Architect at Microsoft" src="assets/banner-light.svg" width="100%">
+  <img alt="Michael Rechani — Senior Cloud &amp; AI Architect at Microsoft" src="assets/banner-light.svg" width="100%">
 </picture>
 
 <p align="center">
@@ -19,6 +19,7 @@ I help teams design secure cloud platforms, modernize applications, and build gr
 
 - 🤖 **[Foundry Agent Lab](https://github.com/michael-rechani/foundry-agent-accelerator)** — Hosted-agent samples on Microsoft Foundry: a private web app, prebuilt review agents, and Terraform for a private-network deployment.
 - 📊 **[Azure AI Observatory](https://github.com/michael-rechani/azure-ai-observability)** — Azure Managed Grafana dashboards for Foundry agents and Azure OpenAI PTUs, with optional cost visibility.
+- 📈 **[PTU Monitoring for APIM](https://github.com/michael-rechani/azure-ptu-apim-monitoring)** — Native Azure Monitor Workbooks for Microsoft Foundry and API Management, starting with estimated PTU usage by APIM subscription.
 
 ## 🎯 What I Focus On
 
