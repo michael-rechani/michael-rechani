@@ -59,7 +59,8 @@ I help teams design secure cloud platforms, modernize applications, and build gr
       <sub><b>Azure AI Fundamentals</b></sub>
     </td>
     <td align="center" width="200">
-      <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/"><sub><b>Azure Administrator Associate</b></sub></a>
+      <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/"><img src="https://images.credly.com/size/340x340/images/336eebfc-0ac3-4553-9a67-b402f491f185/azure-administrator-associate-600x600.png" alt="Azure Administrator Associate" width="120"></a><br>
+      <sub><b>Azure Administrator Associate</b></sub>
     </td>
   </tr>
 </table>
